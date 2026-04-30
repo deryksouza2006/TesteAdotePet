@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "name": "Rex",
+    "species": "dog",
+    "breed": "Labrador Retriever",
+    "age": "3 anos",
+    "image": "https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=500&q=80",
+    "description": "Rex é um cão super dócil, brincalhão e muito carinhoso. Adora passeios ao ar livre, brincar com bolinhas e receber atenção. Se dá bem com pessoas e outros animais."
+  },
+  {
+    "id": "2",
+    "name": "Luna",
+    "species": "dog",
+    "breed": "Boston Terrier",
+    "age": "2 anos",
+    "image": "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=500&q=80",
+    "description": "Luna é cheia de energia e ama brincar. É muito inteligente e aprende comandos com facilidade. Perfeita para famílias ativas que gostam de se divertir."
+  },
+  {
+    "id": "3",
+    "name": "Milo",
+    "species": "cat",
+    "breed": "Sem Raça Definida",
+    "age": "1 ano",
+    "image": "https://images.unsplash.com/photo-1574158622682-e40e69881006?w=500&q=80",
+    "description": "Milo é um gatinho laranja muito tranquilo e afetuoso. Adora cochilar no colo e é ótimo companheiro para quem trabalha em casa. Já é castrado e vacinado."
+  },
+  {
+    "id": "4",
+    "name": "Nina",
+    "species": "cat",
+    "breed": "Gato Preto",
+    "age": "6 meses",
+    "image": "https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=500&q=80",
+    "description": "Nina é uma gatinha preta cheia de personalidade. Ainda é filhote e está aprendendo o mundo. Adora explorar cantinhos da casa e brincar com qualquer coisa que se mova."
+  },
+  {
+    "id": "5",
+    "name": "Buddy",
+    "species": "dog",
+    "breed": "Shih Tzu",
+    "age": "4 anos",
+    "image": "https://images.unsplash.com/photo-1601758125946-6ec2ef64daf8?w=500&q=80",
+    "description": "Buddy é um Shih Tzu super meigo e calmo. Ideal para apartamentos e para pessoas que buscam um companheiro tranquilo. Não late muito e ama receber carinho."
+  },
+  {
+    "id": "6",
+    "name": "Tweety",
+    "species": "bird",
+    "breed": "Calopsita",
+    "age": "1 ano",
+    "image": "https://images.unsplash.com/photo-1452570053594-1b985d6ea890?w=500&q=80",
+    "description": "Tweety é uma calopsita linda e muito comunicativa. Já aprende a imitar sons e adora interagir com as pessoas. Um companheiro alegre que enche a casa de alegria."
+  },
+  {
+    "id": "7",
+    "name": "Nemo",
+    "species": "fish",
+    "breed": "Peixe Palhaço",
+    "age": "8 meses",
+    "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=500&q=80",
+    "description": "Nemo é um peixe palhaço colorido e saudável. Ideal para quem quer um pet bonito e de fácil manutenção. Vem acompanhado de aquário pequeno e ração para o primeiro mês."
+  },
+  {
+    "id": "8",
+    "name": "Pipoca",
+    "species": "rodent",
+    "breed": "Hamster Sírio",
+    "age": "3 meses",
+    "image": "https://images.unsplash.com/photo-1425082661705-1834bfd09dca?w=500&q=80",
+    "description": "Pipoca é um hamster fofo e muito ativo. Adora correr na rodinha e explorar o ambiente. Perfeito para quem quer um primeiro pet fácil de cuidar e cheio de personalidade."
+  }
+]
